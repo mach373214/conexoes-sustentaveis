@@ -1,6 +1,326 @@
 {
   "estudos": [
     {
+      "id": "2026-11-29",
+      "status": "preliminar_mensagem_video_automatico",
+      "tema": "A igreja deve permanecer fundamentada em fé, amor e esperança, viver o evangelho no poder do Espírito Santo, praticar o discipulado e tornar-se um modelo que influencia seus ambientes.",
+      "texto_principal": "1 Tessalonicenses 1:2-10",
+      "texto_principal_youversion": "1TH.1.2-10",
+      "periodo": "29 de novembro a 05 de dezembro de 2026",
+      "mensagem": {
+        "titulo": "Culto de Celebração - PIBJC | 29 11 2026 | 18h30 | Centro de Celebrações",
+        "pregador": "Caian",
+        "url": "https://www.youtube.com/watch?v=18F7H_NHHUE",
+        "video_id": "18F7H_NHHUE",
+        "inicio_segundos": 2925,
+        "inicio_live": "2026-11-29T21:28:49Z",
+        "fim_live": "2026-11-29T23:13:19Z",
+        "detectado_em": "2026-11-29T21:30:28-03:00",
+        "origem": "YouTube Data API v3",
+        "observacao": "Gravação concluída detectada automaticamente. O início exato da pregação será preenchido após conciliação/transcrição.",
+        "inicio_mensagem_status": "detectado_automaticamente",
+        "inicio_mensagem_detectado_em": "2026-11-30T09:01:08",
+        "inicio_mensagem_detector_versao": "04D.4.0",
+        "inicio_mensagem_detector_base": "04D.3.3.1",
+        "inicio_mensagem_confianca": 0.99,
+        "inicio_mensagem_metodo": "youtube_transcript_openai_text_two_pass_assuncao_palavra",
+        "inicio_mensagem_transicao": "Às 00:48:45, o pregador assume a palavra com a saudação \"Boa noite, igreja\", seguida de interação com a congregação e introdução contínua da mensagem.",
+        "inicio_mensagem_motivo": "Este é o primeiro segundo operacional do player porque corresponde à primeira fala contínua do pregador principal após o louvor, antes da leitura bíblica e do desenvolvimento doutrinário.",
+        "analise_video_status": "automatico_confiavel",
+        "analise_video_confianca_tema": 0.99,
+        "analise_video_modelo": "gpt-5.6-luna",
+        "analise_video_em": "2026-11-30T09:01:27",
+        "fim_segundos": 6007
+      },
+      "carta": {
+        "status": "aguardando",
+        "arquivo": null
+      },
+      "transcricao": {
+        "status": "disponivel",
+        "arquivo": "transcricao_2026-11-29.txt",
+        "arquivo_app": "assets/transcricoes/transcricao_2026-11-29.txt",
+        "origem": "youtube",
+        "tipo": "legenda_publica_youtube",
+        "idioma": "pt",
+        "automatica": true,
+        "traduzida_para_pt": false,
+        "video_id": "18F7H_NHHUE",
+        "inicio_segundos": 2925,
+        "fim_segundos": 6007,
+        "escopo": "inicio_ate_fim_confirmado",
+        "fim_confirmado": true,
+        "segmentos": 1077,
+        "caracteres": 50286,
+        "primeiro_segmento_segundos": 2924.92,
+        "ultimo_segmento_segundos": 6006.96,
+        "sha256": "2d6c4ef7bd39876d267178cf368e73716cf4b7b89c23deb1b4240a97008ad86b",
+        "gerada_em": "2026-11-30T09:03:38"
+      },
+      "versao_biblica": {
+        "status": "padrao_app",
+        "sigla": "NAA",
+        "nome": "Nova Almeida Atualizada",
+        "id_youversion": 1840,
+        "fonte": "Padrão do aplicativo"
+      },
+      "oficial": {},
+      "preliminar": {
+        "status": "video_analisado_automaticamente_confiavel",
+        "fonte": "mensagem_oficial_video",
+        "gerado_em": "2026-11-30T09:01:27",
+        "modelo": "gpt-5.6-luna",
+        "resumo": "A mensagem examina a igreja de Tessalônica como exemplo de uma comunidade que, mesmo enfrentando perseguição e sofrimentos, abandonou a idolatria, serviu ao Deus vivo e aguardou a volta de Jesus. A partir do texto, são destacadas marcas como a centralidade da fé, do amor e da esperança; a experiência do evangelho em poder e convicção; o discipulado baseado na reprodução de um modelo de vida; a transformação de imitadores em referências; e o rompimento com o passado para servir no presente e esperar o futuro. A igreja e cada cristão são chamados a viver de modo coerente, influenciando a família, o trabalho e a cidade.",
+        "ideias_centrais": [
+          "A vida cristã deve estar fundamentada na fé, no amor e na esperança, não apenas em conhecimento ou discurso.",
+          "O evangelho deve ser vivido no poder do Espírito Santo, com disciplina espiritual, caráter moldado e coerência entre a mensagem e a conduta.",
+          "O verdadeiro discipulado envolve seguir modelos de vida, abrir o coração, receber correção e reproduzir aquilo que foi aprendido.",
+          "A igreja de Tessalônica passou de imitadora a modelo, tornando-se uma referência cujo testemunho alcançava outras pessoas.",
+          "Os cristãos são chamados a romper com o passado, servir a Deus no presente e aguardar com esperança a volta de Jesus, levando o evangelho aos ambientes onde vivem."
+        ],
+        "perguntas": [
+          "Quais são as três marcas fundamentais da vida cristã destacadas em 1 Tessalonicenses 1?",
+          "De que maneira a vida do cristão deve demonstrar que o evangelho não chegou apenas em palavras, mas também em poder e convicção?",
+          "Quem são as pessoas que você tem seguido como modelos de vida cristã, e para quem você pode ser um modelo?",
+          "Como a mensagem desafia o cristão a viver sua fé no trabalho, na família e em outros ambientes fora da igreja?",
+          "O que significa, na prática, romper com o passado, servir no presente e aguardar a volta de Jesus?"
+        ],
+        "evidencias": [
+          "Às 00:51:15, o pregador anuncia a leitura de 1 Tessalonicenses 1:2-10 e desenvolve a mensagem a partir dessa passagem.",
+          "Às 00:58:15, ele destaca a igreja fundamentada na fé, no amor e na esperança.",
+          "Às 01:06:45, apresenta a igreja como aquela que experimentou o evangelho em poder e convicção.",
+          "Às 01:17:45 e 01:27:45, desenvolve as marcas do discipulado e da passagem de imitadora a modelo.",
+          "Às 01:32:15, resume o chamado como romper com o passado, servir no presente e aguardar o futuro; às 01:39:45 encerra a oração, e às 01:40:15 começa o louvor."
+        ],
+        "confianca_conteudo": 0.99,
+        "confianca_fim": 0.97,
+        "regra_conciliacao": "Quando houver Carta, os itens oficiais da Carta prevalecem. Este bloco permanece identificado como análise da mensagem em vídeo."
+      },
+      "referencias_biblicas": [
+        {
+          "referencia": "1 Tessalonicenses 1:2-10",
+          "conexao": "Núcleo bíblico da mensagem preliminar: fé que trabalha, amor que serve, esperança perseverante, evangelho vivido em poder, discipulado e testemunho público.",
+          "como_usar": "Leia o texto em duas traduções. Peça ao grupo que identifique verbos, atitudes e efeitos comunitários. Ressalte que esta curadoria é complementar à mensagem em vídeo e está sujeita à conciliação quando a Carta oficial chegar.",
+          "pergunta": "Quais evidências do evangelho aparecem na vida da igreja de Tessalônica, além de suas palavras?",
+          "youversion_ref": "https://www.bible.com/pt/bible/129/1TH.1.2-10.NVI"
+        },
+        {
+          "referencia": "1 Coríntios 11:1",
+          "conexao": "Ajuda a discutir o discipulado como imitação responsável de um modelo de vida que aponta para Cristo, e não para a autopromoção do discipulador.",
+          "como_usar": "Converse sobre a diferença entre pedir que alguém imite discursos e oferecer um exemplo observável de caráter, serviço, arrependimento e perseverança.",
+          "pergunta": "Que aspecto da sua vida você poderia recomendar que outra pessoa imitasse com segurança?",
+          "youversion_ref": "https://www.bible.com/pt/bible/129/1CO.11.1.NVI"
+        },
+        {
+          "referencia": "Mateus 28:18-20",
+          "conexao": "Amplia o tema da reprodução do discipulado: fazer discípulos envolve presença, ensino, obediência e acompanhamento contínuo.",
+          "como_usar": "Use o texto para planejar uma ação simples de discipulado durante a semana: uma conversa intencional, uma visita, uma oração ou o acompanhamento de alguém novo na fé.",
+          "pergunta": "Quem está sendo acompanhado por você de modo intencional e constante?",
+          "youversion_ref": "https://www.bible.com/pt/bible/129/MAT.28.18-20.NVI"
+        }
+      ],
+      "filmes_series": [
+        {
+          "tipo": "filme",
+          "titulo": "The Forge",
+          "conexao": "O filme apresenta um jovem acompanhado por mentores e desafiado a amadurecer por meio de relacionamentos, responsabilidade e discipulado. Pode ilustrar a passagem de alguém sem direção para uma vida influenciada por modelos concretos.",
+          "como_usar": "Exiba o trailer oficial ou selecione previamente uma sessão do filme. Depois, peça ao grupo que observe quais pessoas influenciam o protagonista, quais correções ele recebe e como o acompanhamento se transforma em responsabilidade pessoal.",
+          "pergunta": "O que caracteriza um mentor que forma pessoas sem controlar suas decisões?",
+          "url_oficial": "https://www.theforgemovie.com/",
+          "url_clipe": "https://www.youtube.com/watch?v=iAt_j6zEeF0",
+          "incorporar_clipe": true
+        }
+      ],
+      "livros": [
+        {
+          "titulo": "Discipulado",
+          "autor": "Mark Dever",
+          "conexao": "Oferece uma abordagem prática do discipulado no contexto da igreja local, relacionando relacionamentos, maturidade cristã e cultura comunitária.",
+          "como_usar": "Utilize a prévia legal para selecionar um trecho curto e discutir como o pequeno grupo pode deixar de ser apenas um espaço de reunião e tornar-se uma rede de formação, cuidado e serviço.",
+          "pergunta": "Que hábitos comunitários tornam o discipulado visível no cotidiano da igreja?",
+          "url_trecho": "https://institucional.vidanova.com.br/wp-content/uploads/discipulado_9marcas_trecho.pdf",
+          "url_pdf_legal": null,
+          "url_audio_legal": null,
+          "url_editora": "https://www.vidanova.com.br/livros/discipulado",
+          "nota_acesso": "Foi localizada uma prévia legal em português. Não foi localizado, na busca realizada, PDF integral ou áudio/audiolivro legal em português."
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "1 Tessalonicenses | BibleProject Português",
+          "fonte": "BibleProject Português",
+          "url": "https://www.youtube.com/watch?v=HEjuHQagEfY",
+          "conexao": "Apresenta uma visão geral da carta, incluindo a realidade de uma igreja perseguida, a esperança da volta de Jesus e o testemunho que se espalha para além da comunidade local.",
+          "como_usar": "Assista antes da leitura de 1 Tessalonicenses 1:2-10. Peça ao grupo que anote como a identidade da igreja, seu sofrimento e sua esperança se relacionam.",
+          "pergunta": "Como a esperança futura pode fortalecer uma presença fiel no presente?"
+        }
+      ],
+      "musicas_complementares": [
+        {
+          "titulo": "Fé e esperança",
+          "interprete": "Zeca Pagodinho e Noah",
+          "conexao": "A canção pode abrir uma conversa sobre fé, esperança, compaixão, partilha e responsabilidade diante do sofrimento humano. É um recurso cultural complementar, não uma expressão da mensagem do pregador.",
+          "pergunta": "Como fé e esperança se tornam atitudes concretas de cuidado, partilha e reconciliação?",
+          "url_oficial": "https://www.youtube.com/watch?v=DoHxYFeknyg",
+          "decisao": "usar_com_critério",
+          "motivo": "O tema dialoga com fé, esperança, amor e serviço ao próximo, mas a linguagem e o gênero musical podem não corresponder às preferências de todos os grupos."
+        },
+        {
+          "titulo": "Eu Creio (Believe For It)",
+          "interprete": "Gabriela Rocha",
+          "conexao": "Pode ser usada como transição para uma oração sobre confiança em Deus e perseverança, relacionando a esperança da igreja de Tessalônica com a fidelidade cristã no presente.",
+          "pergunta": "Que diferença existe entre declarar fé e viver de modo coerente com ela?",
+          "url_oficial": "https://www.youtube.com/watch?v=2FEMS7p4sXI",
+          "decisao": "usar_com_critério",
+          "motivo": "Recurso diretamente relacionado à fé e à perseverança; recomenda-se verificar previamente a adequação musical ao perfil do grupo."
+        }
+      ],
+      "atualidade": [
+        {
+          "abrangencia": "local/regional — Espírito Santo",
+          "titulo": "Projeto Jesus na Praça leva solidariedade e esperança a 72 crianças no Espírito Santo",
+          "veiculo": "Associação Sul-Espírito-Santense da Igreja Adventista do Sétimo Dia",
+          "data": "10 de novembro de 2026",
+          "url": "https://www.asdmr.org.br/site/campo-grande-vila-carvalho/noticias/projeto-jesus-na-praca-leva-solidariedade-e-esperanca-a-72-criancas-no-espirito-santo",
+          "conexao": "A iniciativa combina ação social, atividades com crianças, voluntariado e aproximação comunitária fora do espaço de culto. Pode ajudar o grupo a refletir sobre uma igreja cujo testemunho alcança a cidade e se torna reconhecível por meio do serviço.",
+          "dilema": "Como evitar que ações sociais sejam apenas eventos pontuais ou instrumentos de divulgação religiosa, desenvolvendo cuidado contínuo, escuta e parceria com a comunidade?",
+          "pergunta": "Que necessidade concreta do nosso bairro pode ser acolhida por uma ação simples, responsável e continuada?"
+        },
+        {
+          "abrangencia": "local/regional — Vitória, Espírito Santo",
+          "titulo": "Fé, arte e solidariedade marcam programação da Festa da Medalha Milagrosa na Igreja do Carmo",
+          "veiculo": "Arquidiocese de Vitória",
+          "data": "25 de novembro de 2026",
+          "url": "https://www.aves.org.br/festa-da-medalha-milagrosa-na-historica-igreja-do-carmo/",
+          "conexao": "A programação relaciona espiritualidade, cultura e solidariedade em um espaço histórico da cidade. Serve como ponto de partida para discutir como comunidades religiosas podem influenciar seus ambientes sem se limitar às atividades internas.",
+          "dilema": "Como preservar a identidade espiritual de uma comunidade e, ao mesmo tempo, acolher pessoas diferentes, valorizar a cultura local e responder a necessidades sociais reais?",
+          "pergunta": "Que sinais mostram que uma igreja está presente na cidade de maneira relevante e servidora?"
+        }
+      ],
+      "situacoes_cotidianas": [
+        {
+          "contexto": "Trabalho",
+          "titulo": "A fé que aparece nas decisões profissionais",
+          "situacao": "Uma pessoa participa ativamente da igreja, mas no trabalho omite erros, atribui a si o mérito de colegas e evita defender alguém tratado injustamente para não perder prestígio.",
+          "pergunta": "Que mudança concreta demonstraria que o evangelho chegou também em poder, caráter e convicção ao ambiente profissional?"
+        },
+        {
+          "contexto": "Família",
+          "titulo": "Discipulado sem discurso",
+          "situacao": "Um adulto deseja influenciar positivamente os filhos ou irmãos, mas percebe que suas palavras sobre fé não combinam com a forma como reage sob pressão, pede desculpas ou trata pessoas dentro de casa.",
+          "pergunta": "Que prática de arrependimento, escuta ou serviço poderia tornar o testemunho mais coerente?"
+        },
+        {
+          "contexto": "Comunidade",
+          "titulo": "Da reunião à presença no bairro",
+          "situacao": "O pequeno grupo se reúne semanalmente, porém quase não conhece os desafios das pessoas que vivem ao redor do local de encontro.",
+          "pergunta": "Como o grupo poderia escutar o bairro e transformar essa escuta em uma ação de cuidado que não seja improvisada nem paternalista?"
+        },
+        {
+          "contexto": "Redes sociais",
+          "titulo": "Influência e responsabilidade",
+          "situacao": "Uma pessoa publica conteúdos religiosos com frequência, mas compartilha notícias sem verificar, responde com agressividade e trata opiniões diferentes como ameaça à fé.",
+          "pergunta": "Que tipo de influência digital corresponde a uma comunidade que pretende ser modelo para outras pessoas?"
+        }
+      ],
+      "dinamicas": [
+        {
+          "titulo": "De imitadores a modelos",
+          "duracao": "25 a 35 minutos",
+          "objetivo": "Identificar modelos de vida cristã, reconhecer marcas observáveis de maturidade e escolher uma prática concreta para reproduzir durante a semana.",
+          "materiais": "Bíblias, folhas ou cartões e canetas.",
+          "passos": [
+            "Divida o grupo em trios e leia 1 Tessalonicenses 1:2-10.",
+            "Cada participante escreve, sem expor detalhes constrangedores, uma pessoa que o ajudou a amadurecer na fé e uma característica observável dessa pessoa.",
+            "Os trios organizam as características em três grupos: fé, amor e esperança.",
+            "Cada participante escolhe uma prática simples que deseja reproduzir em casa, no trabalho ou na comunidade.",
+            "Finalize com uma oração em duplas, pedindo coerência entre mensagem, caráter e ação."
+          ],
+          "perguntas": [
+            "O que torna um modelo de vida confiável?",
+            "Que diferença existe entre copiar comportamentos externos e aprender um caminho de fidelidade?",
+            "Que prática escolhida pode ser verificada durante a próxima semana?"
+          ]
+        },
+        {
+          "titulo": "Mapa de influência e serviço",
+          "duracao": "30 a 40 minutos",
+          "objetivo": "Relacionar a vocação da igreja como referência com os ambientes concretos nos quais seus participantes vivem.",
+          "materiais": "Papel grande ou quadro, post-its e canetas.",
+          "passos": [
+            "Desenhe quatro áreas: família, trabalho ou estudo, vizinhança e ambiente digital.",
+            "Cada participante registra uma influência positiva que sua igreja já exerce e uma lacuna percebida em cada área.",
+            "O grupo escolhe uma lacuna realista para investigar melhor, sem presumir que já conhece a necessidade.",
+            "Elabore uma ação de escuta ou serviço com responsável, prazo, público envolvido e critério de avaliação.",
+            "Combine uma revisão no próximo encontro para verificar se a ação respeitou a dignidade e a participação das pessoas atendidas."
+          ],
+          "perguntas": [
+            "Estamos tentando impor uma solução ou ouvindo as pessoas afetadas?",
+            "Como saberemos se a ação produziu cuidado real?",
+            "Que limites e parcerias são necessários para agir com responsabilidade?"
+          ]
+        }
+      ],
+      "sustentabilidade": {},
+      "perguntas_adicionais": [
+        {
+          "tipo": "conciliação editorial",
+          "pergunta": "Que elementos desta curadoria deverão ser revisados quando a Carta oficial chegar, especialmente se houver diferenças de ênfase em relação à análise automática do vídeo?"
+        },
+        {
+          "tipo": "discernimento",
+          "pergunta": "Como distinguir influência cristã saudável de busca por reconhecimento, controle ou reprodução de uma cultura religiosa específica?"
+        },
+        {
+          "tipo": "aplicação",
+          "pergunta": "Qual ambiente fora da igreja mais precisa de uma presença marcada simultaneamente por fé, amor e esperança?"
+        },
+        {
+          "tipo": "avaliação",
+          "pergunta": "Que evidência concreta mostraria, ao final da semana, que o grupo passou de reflexão para discipulado e serviço?"
+        }
+      ],
+      "prioridades": [
+        {
+          "recurso": "1 Tessalonicenses 1:2-10 na YouVersion",
+          "motivo": "É o texto principal e organiza todos os eixos da mensagem: fé, amor, esperança, poder do Espírito, imitação, modelo, ruptura com a idolatria, serviço e expectativa da volta de Jesus."
+        },
+        {
+          "recurso": "Dinâmica De imitadores a modelos",
+          "motivo": "Traduz o eixo do discipulado em uma prática adequada a pequenos grupos, com foco em exemplos observáveis e reprodução responsável."
+        },
+        {
+          "recurso": "Vídeo do BibleProject sobre 1 Tessalonicenses",
+          "motivo": "Oferece contexto visual e literário da carta antes da discussão, sem ser apresentado como fala do pregador."
+        },
+        {
+          "recurso": "Projeto Jesus na Praça",
+          "motivo": "Fornece um exemplo regional recente de fé expressa por serviço comunitário e ajuda o grupo a conectar testemunho cristão com presença pública responsável."
+        },
+        {
+          "recurso": "Livro Discipulado, de Mark Dever",
+          "motivo": "A prévia legal em português oferece base adicional para aprofundar o discipulado no contexto da igreja local."
+        }
+      ],
+      "avisos_semana": {
+        "status": "disponivel",
+        "video_id": "pS-xoMr7_I8",
+        "url": "https://www.youtube.com/watch?v=pS-xoMr7_I8",
+        "inicio_segundos": 0,
+        "fim_segundos": 185,
+        "origem": "PIBJC News oficial publicado separadamente",
+        "rota": "video_separado_primario",
+        "metodo_deteccao": "194_HOMOLOGAR_RESOLVEDOR_PIBJC_NEWS_SEPARADO_V1_0_4",
+        "titulo": "PIBJC News | 29.11.26",
+        "data_publicacao": "2026-11-29",
+        "validacao_metadados": "homologada_194_v1_0_5",
+        "validacao_visual": "nao_necessaria_video_oficial_separado",
+        "revisado": false,
+        "transcricao_persistida": false,
+        "gerado_em": "2026-11-29T21:30:42"
+      }
+    },
+    {
       "id": "2026-11-22",
       "status": "mensagem_detectada_aguardando_transcricao",
       "tema": "Mensagem detectada — aguardando identificação",
